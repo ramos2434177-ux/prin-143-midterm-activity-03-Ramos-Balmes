@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+  targetNamespace="https://www.example.com"
+  xmlns="https://www.example.com"
+  elementFormDefault="qualified">
+
+  <xs:element name="politician">
+    <xs:complexType>
+        <xs:sequence>
+            <xs:element name="politicianID" type="xs:integer"/>
+            <xs:element name="name" type="xs:string"/>
+            <xs:element name="age">
+                <xs:simpleType>
+                        <xs:restriction base="xs:integer">
+                            <xs:enumeration value="30"/>
+                            <xs:enumeration value="31"/>
+                            <xs:enumeration value="32"/>
+                            <xs:enumeration value="33"/>
+                            <xs:enumeration value="34"/>
+                            <xs:enumeration value="35"/>
+                        </xs:restriction>
+                    </xs:simpleType>
+            </xs:element>
+            <xs:element name="address">
+                <xs:simpleType>
+                    <xs:restriction base="xs:string">
+                        <xs:maxLength value="30"/>
+                    </xs:restriction>
+                </xs:simpleType>
+            </xs:element>
+            <xs:element name="registrationDate" type="xs:date"/>
+        </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

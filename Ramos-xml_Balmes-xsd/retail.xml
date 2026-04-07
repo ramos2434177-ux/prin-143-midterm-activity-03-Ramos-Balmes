@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<retail xmlns="https://www.example.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="https://www.example.com retail.xsd">
+    <batchNumber>A52681</batchNumber>
+    <brandName>Kopiko Lucky Day</brandName>
+    <category>Beverage</category>
+    <expiry>2027-09-02</expiry>
+    <price>35.15</price>
+</retail>

@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+  targetNamespace="https://www.example.com"
+  xmlns="https://www.example.com"
+  elementFormDefault="qualified">
+
+  <xs:element name="movies">
+    <xs:complexType>
+        <xs:sequence>
+            <xs:element name="movieCode" type="xs:integer"/>
+            <xs:element name="title">
+                <xs:simpleType>
+                    <xs:restriction base="xs:string">
+                        <xs:maxLength value="25"/>
+                    </xs:restriction>
+                </xs:simpleType>
+            </xs:element>
+            <xs:element name="releaseDate" type="xs:date"/>
+            <xs:element name="viewCount" type="xs:integer"/>
+            <xs:element name="ratings">
+                <xs:simpleType>
+                    <xs:restriction base="xs:float">
+                        <xs:enumeration value="1.0"/>
+                        <xs:enumeration value="1.5"/>
+                        <xs:enumeration value="2.0"/>
+                        <xs:enumeration value="2.5"/>
+                        <xs:enumeration value="3.0"/>
+                        <xs:enumeration value="3.5"/>
+                        <xs:enumeration value="4.0"/>
+                        <xs:enumeration value="4.5"/>
+                        <xs:enumeration value="5.0"/>
+                    </xs:restriction>
+                </xs:simpleType>
+            </xs:element>
+        </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

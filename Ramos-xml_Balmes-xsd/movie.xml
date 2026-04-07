@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<movies xmlns="https://www.example.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="https://www.example.com movies.xsd">
+    <movieCode>1000298</movieCode>
+    <title>How to Train Your Dragon</title>
+    <releaseDate>2025-06-13</releaseDate>
+    <viewCount>635000000</viewCount>
+    <ratings>5.0</ratings>
+</movies>

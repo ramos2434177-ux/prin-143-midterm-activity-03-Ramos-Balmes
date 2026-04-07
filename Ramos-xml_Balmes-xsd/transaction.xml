@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<transactions xmlns="https://www.example.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="https://www.example.com transactions.xsd">
+    <transactorID>519283321743</transactorID>
+    <transactionID>882047519302</transactionID>
+    <transactionDate>2026-02-04</transactionDate>
+    <recipientID>100293847566</recipientID>
+    <withdrawalAmount>50000</withdrawalAmount>
+</transactions>

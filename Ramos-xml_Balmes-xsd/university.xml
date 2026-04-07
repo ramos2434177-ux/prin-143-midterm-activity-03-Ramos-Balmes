@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<university xmlns="https://www.example.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="https://www.example.com university.xsd">
+    <studentNumber>2024-34177</studentNumber>
+    <name>Dart Jhacob D.C. Ramos</name>
+    <age>20</age>
+    <department>AMT</department>
+    <course>BSIT</course>
+</university>
